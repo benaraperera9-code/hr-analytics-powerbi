@@ -25,7 +25,11 @@
 
 **▶️ Full walkthrough** (press play)
 
-⬇️ DELETE THIS LINE AND DRAG THE VIDEO "hr-analytics-powerbi.mp4" HERE
+
+
+https://github.com/user-attachments/assets/01a02037-0cf7-4a55-ae50-55c0ff2847d7
+
+
 
 ---
 
